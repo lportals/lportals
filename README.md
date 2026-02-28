@@ -1,12 +1,18 @@
-<div align="center">
-
+<!-- Header Section -->
 # Hey, I'm Luis Portal 👋
 
-**Software Engineer · Mobile & Web Architect · Product Designer**
+**Systems Engineer | Product Designer | Mobile & Web Developer**
 
-Building polished, production-grade applications with a deep focus on architecture, performance, and user experience.
+I love building products from end-to-end. My background in Business Intelligence and Product Design shapes how I approach development—I care just as much about the architecture as I do about the pixels and user experience. 
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-luisportal.com-000?style=for-the-badge&logo=safari&logoColor=white)](https://luisportal.com)
+Currently, I'm focused on building scalable custom apps for mobile and web. When I'm not coding, you can find me at the gym, hanging out with my family, or taking orders from my cat son. 🐈
+
+<div align="center">
+  <br>
+  <a href="https://portfolio-lportals-projects.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/View_My_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+</div>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-lportal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lportal/)
 [![X](https://img.shields.io/badge/X-@pxrtal-000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/pxrtal)
 
